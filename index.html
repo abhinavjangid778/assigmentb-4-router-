@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard - Professional</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <meta name="theme-color" content="#3b82f6">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Notifications Banner -->
+  <div id="notifications" class="notifications">
+    <!-- Dynamic notifications -->
+  </div>
+
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h2>📊 Dashboard</h2>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item active" data-section="profile"><span>👤</span> Profile</li>
+        <li class="nav-item" data-section="courses"><span>📚</span> Courses</li>
+        <li class="nav-item" data-section="grades"><span>📈</span> Grades</li>
+        <li class="nav-item" data-section="stats"><span>📊</span> Stats</li>
+      </ul>
+      <div class="sidebar-footer">
+        <button id="dark-toggle" class="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="header">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+        <h1 id="page-title">Profile</h1>
+      </header>
+
+      <!-- Profile Section -->
+      <section id="profile" class="content-section active">
+        <div class="profile-card glass">
+          <div class="avatar-container">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&crop=face" alt="John Doe" class="avatar">
+            <div class="status-online"></div>
+          </div>
+          <h2>John Doe</h2>
+          <p class="student-id">ID: STU-2024-001</p>
+          <p class="email">john.doe@university.edu</p>
+          <p class="enrollment">Enrolled: Sep 2023</p>
+          <div class="profile-actions">
+            <button class="btn btn-primary">Edit Profile</button>
+            <button class="btn btn-secondary">Settings</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Courses Section -->
+      <section id="courses" class="content-section">
+        <div class="section-header">
+          <h2>My Courses</h2>
+          <div class="search-container">
+            <input type="text" id="course-search" placeholder="🔍 Search courses..." class="search-input">
+          </div>
+        </div>
+        <div class="courses-grid" id="courses-list">
+          <!-- Dynamic -->
+        </div>
+      </section>
+
+      <!-- Grades Section -->
+      <section id="grades" class="content-section">
+        <div class="section-header">
+          <h2>Recent Grades</h2>
+          <div class="search-container">
+            <input type="text" id="grade-search" placeholder="🔍 Search assignments..." class="search-input">
+          </div>
+        </div>
+        <div class="table-container">
+          <table class="grades-table" id="grades-table">
+            <thead>
+              <tr>
+                <th>Assignment</th>
+                <th>Course</th>
+                <th>Grade</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="grades-body">
+              <!-- Dynamic -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section id="stats" class="content-section">
+        <div class="section-header">
+          <h2>Analytics Dashboard</h2>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card glass">
+            <div class="stat-value" id="gpa">3.85</div>
+            <div class="stat-label">GPA</div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-value" id="attendance">97%</div>
+            <div class="stat-label">Attendance</div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-value" id="credits">68</div>
+            <div class="stat-label">Credits</div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-value" id="completed">10/15</div>
+            <div class="stat-label">Courses</div>
+          </div>
+        </div>
+        <div class="charts-grid">
+          <div class="chart-container">
+            <canvas id="gradesChart"></canvas>
+          </div>
+          <div class="chart-container">
+            <canvas id="courseChart"></canvas>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

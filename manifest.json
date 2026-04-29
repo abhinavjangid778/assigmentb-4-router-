@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/web-manifest",
+  "name": "Student Dashboard",
+  "short_name": "StudentDash",
+  "description": "Professional student dashboard for tracking courses, grades, and analytics",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#3b82f6",
+  "theme_color_dark": "#1e293b",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9Ijk2IiBjeT0iOTYiIHI9Ijk2IiBmaWxsPSIjM0I4MkY2Ii8+CjxwYXRoIGQ9Ik0xMjEuNyA2OC43QzEyMC44IDY4LjcgMTE5LjkgNjguMiAxMTkuNCA2OC4yQzExOS4xIDY4LjIgMTE4LjcgNjguNyAxMTguNCA2OS4zQzExOC4xIDY5LjkgMTE4LjcgNzAuNCAxMTkuNCA3MC45QzEyMC4xIDcxLjQgMTIxIDcxLjEgMTIxLjcgNzAuNUMxMjIuNCA3MC4xIDEyMi44IDY5LjQgMTIyLjcgNjguN0MxMjIuNyA2OC43IDEyMi4xIDY4LjcgMTIxLjcgNjguN1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xNTEgMTM1QzE1MSAxMzUgMTUxIDEzNSAxNTEgMTM1QzE1MSAxMzUgMTUxIDEzNSAxNTEgMTM1WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "lang": "en",
+  "dir": "ltr",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
+
